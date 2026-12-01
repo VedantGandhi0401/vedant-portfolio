@@ -14,13 +14,13 @@ const contactLinks = [
     icon: GithubIcon,
     label: "GitHub",
     href: siteConfig.github,
-    display: "github.com/vedantgandhi",
+    display: "github.com/VedantGandhi04",
   },
   {
     icon: LinkedinIcon,
     label: "LinkedIn",
     href: siteConfig.linkedin,
-    display: "linkedin.com/in/vedantgandhi",
+    display: "linkedin.com/in/ivedantgandhi",
   },
 ];
 

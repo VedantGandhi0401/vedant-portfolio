@@ -157,8 +157,9 @@ export const softwareEngineerProfile: ProfileData = {
       period: "Jun 2024 – Aug 2024",
       location: "Mumbai, India",
       bullets: [
-        "Reduced API response times by integrating Redis caching for high-frequency investment data queries and migrating hot endpoints from Express to Fastify, cutting redundant database roundtrips.",
-        "Built and optimised Node.js backend services for an investment advisory platform, delivering production enhancements within a small Agile team.",
+        "Reduced API response times by integrating Redis caching for frequently accessed investment data and migrating selected endpoints from Express to Fastify, cutting redundant database roundtrips.",
+        "Built full-stack features across Vue.js frontend and Node.js backend for an investment advisory platform serving retail investors.",
+        "Shipped production enhancements to investor-facing workflows within a small Agile team using Git-based code review and iterative delivery.",
       ],
     },
   ],
@@ -182,27 +183,31 @@ export const softwareEngineerProfile: ProfileData = {
   skillGroups: [
     {
       category: "Languages",
-      skills: ["Java", "Python", "JavaScript", "TypeScript"],
+      skills: ["Python", "Java", "SQL", "TypeScript", "JavaScript"],
+    },
+    {
+      category: "GenAI / LLM",
+      skills: ["RAG", "LlamaIndex", "Amazon Bedrock", "GPT-4o", "Claude", "Prompt Engineering", "Qdrant (vector search)"],
+    },
+    {
+      category: "ML / DL",
+      skills: ["PyTorch", "Scikit-Learn", "NumPy", "OpenCV"],
+    },
+    {
+      category: "Serving & Cloud",
+      skills: ["FastAPI", "REST APIs", "Docker", "Kubernetes", "AWS (Bedrock, Lambda, API Gateway, S3, DynamoDB)"],
+    },
+    {
+      category: "Data & Tools",
+      skills: ["PostgreSQL", "Redis", "Git/GitHub", "Jenkins (CI/CD)", "Linux"],
     },
     {
       category: "Backend",
-      skills: ["Spring Boot", "Node.js", "Express.js", "Fastify", "REST APIs", "Microservices"],
-    },
-    {
-      category: "Databases",
-      skills: ["PostgreSQL", "MongoDB", "Redis", "Cassandra"],
-    },
-    {
-      category: "Messaging",
-      skills: ["Apache Kafka"],
-    },
-    {
-      category: "DevOps",
-      skills: ["Linux", "Nginx", "Docker", "Jenkins", "GitHub", "CI/CD"],
+      skills: ["Spring Boot", "Node.js", "Microservices"],
     },
     {
       category: "Concepts",
-      skills: ["System Design", "OOP", "Agile", "Production Support", "Distributed Systems"],
+      skills: ["System Design", "Distributed Systems"],
     },
   ],
 };
