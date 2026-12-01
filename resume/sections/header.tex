@@ -17,6 +17,15 @@
 
 
 % ------------------------------------------------------------
+% LOCATION — centered line between the name and contact row
+% ------------------------------------------------------------
+\begin{center}
+  \mbox{\faMapMarker\hspace{2pt}Mumbai, Maharashtra}
+\end{center}
+\vspace{-2pt}
+
+
+% ------------------------------------------------------------
 % \ResumeContact{} — defined in settings.tex
 % Everything inside the braces is centered on one line.
 %
@@ -32,23 +41,20 @@
 \ResumeContact{
 
   % Each item is wrapped in \mbox{} to prevent line breaks mid-item.
-  % \hspace{6pt}$\vert$\hspace{6pt} is used as a separator.
+  % \hspace{4pt}$\vert$\hspace{4pt} is used as a separator.
 
-  % --- Location ---
-  \mbox{\faMapMarker\hspace{2pt}Mumbai}
-  \hspace{6pt}$|$\hspace{6pt}
   % --- Phone ---
   \mbox{\faPhone\hspace{2pt}+91 93223 18219}
-  \hspace{6pt}$|$\hspace{6pt}
+  \hspace{4pt}$|$\hspace{4pt}
   % --- Email ---
   \mbox{\faEnvelope\hspace{2pt}\href{mailto:vagandhi04@gmail.com}{vagandhi04@gmail.com}}
-  \hspace{6pt}$|$\hspace{6pt}
-  % --- LinkedIn ---
-  \mbox{\faLinkedinSquare\hspace{2pt}\href{https://www.linkedin.com/in/vedant-gandhi-496308229/}{www.linkedin.com/in/vedant-gandhi-496308229}}
-  \hspace{6pt}$|$\hspace{6pt}
+  \hspace{4pt}$|$\hspace{4pt}
+  % --- LinkedIn (shortened display text to keep header on one line) ---
+  \mbox{\faLinkedinSquare\hspace{2pt}\href{https://www.linkedin.com/in/ivedantgandhi/}{ivedantgandhi}}
+  \hspace{4pt}$|$\hspace{4pt}
   % --- GitHub ---
-  \mbox{\faGithub\hspace{2pt}\href{https://github.com/VedantGandhi04}{github.com/VedantGandhi04}}
-  \hspace{6pt}$|$\hspace{6pt}
+  \mbox{\faGithub\hspace{2pt}\href{https://github.com/VedantGandhi04}{VedantGandhi04}}
+  \hspace{4pt}$|$\hspace{4pt}
   % --- Portfolio ---
   \mbox{\faGlobe\hspace{2pt}\href{https://vedant-portfolio-orpin.vercel.app/}{Portfolio}}
 

@@ -5,7 +5,7 @@ export const siteConfig = {
   location: "Mumbai, India",
   email: "vagandhi04@gmail.com",
   github: "https://github.com/VedantGandhi04",
-  linkedin: "https://www.linkedin.com/in/vedant-gandhi-496308229/",
+  linkedin: "https://www.linkedin.com/in/ivedantgandhi/",
 };
 
 // ─── Types ────────────────────────────────────────────────────────────────────
@@ -62,10 +62,10 @@ export const dataScientistProfile: ProfileData = {
       period: "Jun 2025 – Present",
       location: "Mumbai, India",
       bullets: [
-        "Built an enterprise RAG platform (LlamaIndex, GPT-4o/Claude, Qdrant, Redis) enabling investment analysts to query and synthesize proprietary research documents, with metadata-based access control and reranking to improve retrieval precision.",
-        "Instrumented 200+ GA4 and Google Tag Manager events across investor journeys, applying behavioral analytics to expose funnel drop-off patterns and inform product decisions directly from data.",
-        "Designed and deployed LLM-powered document intelligence pipelines over large unstructured financial corpora, cutting analyst research turnaround time from days to minutes.",
-        "Collaborated with Product and Business stakeholders to translate analytical requirements into production implementations, operating end-to-end from data instrumentation to model serving.",
+        "Built an enterprise RAG platform using LlamaIndex, GPT-4o/Claude, Qdrant and Redis, applying metadata-based access control and reranking to improve retrieval precision and cut analyst research turnaround from days to minutes.",
+        "Instrumented 200+ GA4 and Google Tag Manager events across Add-to-Cart, QuickPay, STP, SWP, Redeem and Login investor journeys, exposing funnel drop-off patterns that directly informed product decisions.",
+        "Deployed LLM-powered document intelligence pipelines over large unstructured financial corpora, automating research synthesis and accelerating analyst output across every covered stock.",
+        "Translated analytical requirements from Product and Business stakeholders into production implementations, operating end-to-end from data instrumentation to model serving.",
       ],
     },
   ],
@@ -145,10 +145,10 @@ export const softwareEngineerProfile: ProfileData = {
       period: "Jun 2025 – Present",
       location: "Mumbai, India",
       bullets: [
-        "Engineered production Java/Spring Boot APIs powering investor-facing wealth management features across SIP, Lump Sum and Goal Planning workflows on a regulated fintech platform at scale.",
-        "Improved Lighthouse scores from 20–30 to 70–80 by diagnosing and resolving production performance bottlenecks across B2B and B2C investment platforms — applying SSR, Critical CSS, Akamai CDN caching, and lazy loading.",
-        "Built an enterprise RAG platform (LlamaIndex, GPT-4o/Claude, Qdrant, Redis) enabling investment analysts to securely query proprietary research documents, with metadata-based access control preventing document leakage.",
-        "Collaborated directly with Product, QA, and Business teams across sprint planning and production release cycles to deliver financial features in an Agile environment.",
+        "Engineered production Java/Spring Boot APIs powering SIP, Lump Sum and Goal Planning wealth management workflows, serving investor-facing features on a regulated fintech platform at scale.",
+        "Lifted Lighthouse performance scores from 20–30 to 70–80 across B2B and B2C investment platforms by diagnosing production bottlenecks and applying SSR, Critical CSS, Akamai CDN caching and lazy loading.",
+        "Built an enterprise RAG platform on LlamaIndex, GPT-4o/Claude, Qdrant and Redis with metadata-based access control, enabling analysts to securely query proprietary research without document leakage.",
+        "Delivered financial features across sprint planning and production release cycles in an Agile environment, collaborating directly with Product, QA and Business teams.",
       ],
     },
     {
