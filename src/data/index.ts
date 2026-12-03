@@ -63,8 +63,8 @@ export const dataScientistProfile: ProfileData = {
       location: "Mumbai, India",
       bullets: [
         "Built an enterprise RAG platform using LlamaIndex, GPT-4o/Claude, Qdrant and Redis, applying metadata-based access control and reranking to improve retrieval precision and cut analyst research turnaround from days to minutes.",
-        "Instrumented 200+ GA4 and Google Tag Manager events across Add-to-Cart, QuickPay, STP, SWP, Redeem and Login investor journeys, exposing funnel drop-off patterns that directly informed product decisions.",
         "Deployed LLM-powered document intelligence pipelines over large unstructured financial corpora, automating research synthesis and accelerating analyst output across every covered stock.",
+        "Instrumented 200+ GA4 and Google Tag Manager events across Add-to-Cart, QuickPay, STP, SWP, Redeem and Login investor journeys, exposing funnel drop-off patterns that directly informed product decisions.",
         "Translated analytical requirements from Product and Business stakeholders into production implementations, operating end-to-end from data instrumentation to model serving.",
       ],
     },
@@ -123,7 +123,7 @@ export const dataScientistProfile: ProfileData = {
     },
     {
       category: "Concepts",
-      skills: ["Feature Engineering", "Imbalanced Learning", "Model Evaluation", "Distributed Systems"],
+      skills: ["Feature Engineering", "Imbalanced Learning", "Model Evaluation", "Distributed Systems", "AI/ML"],
     },
   ],
 };
@@ -145,9 +145,9 @@ export const softwareEngineerProfile: ProfileData = {
       period: "Jun 2025 – Present",
       location: "Mumbai, India",
       bullets: [
-        "Engineered production Java/Spring Boot APIs powering SIP, Lump Sum and Goal Planning wealth management workflows, serving investor-facing features on a regulated fintech platform at scale.",
-        "Lifted Lighthouse performance scores from 20–30 to 70–80 across B2B and B2C investment platforms by diagnosing production bottlenecks and applying SSR, Critical CSS, Akamai CDN caching and lazy loading.",
         "Built an enterprise RAG platform on LlamaIndex, GPT-4o/Claude, Qdrant and Redis with metadata-based access control, enabling analysts to securely query proprietary research without document leakage.",
+        "Engineered production Java/Spring Boot APIs powering SIP, Lump Sum and Goal Planning wealth management workflows, serving investor-facing features on a regulated fintech platform at scale.",
+        "Lifted Lighthouse performance scores from 20–30 to 70–80 (page load time reduced by 60%) across B2B and B2C investment platforms by diagnosing production bottlenecks and applying SSR, Critical CSS, Akamai CDN caching and lazy loading.",
         "Delivered financial features across sprint planning and production release cycles in an Agile environment, collaborating directly with Product, QA and Business teams.",
       ],
     },
@@ -207,7 +207,7 @@ export const softwareEngineerProfile: ProfileData = {
     },
     {
       category: "Concepts",
-      skills: ["System Design", "Distributed Systems"],
+      skills: ["System Design", "Distributed Systems", "AI/ML"],
     },
   ],
 };
