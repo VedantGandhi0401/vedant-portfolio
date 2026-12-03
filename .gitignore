@@ -46,3 +46,7 @@ resume/*.log
 resume/*.out
 resume/*.fls
 resume/*.fdb_latexmk
+
+# stray direct-compile artifacts
+resume/main.pdf
+resume/main.synctex.gz
