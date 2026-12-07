@@ -20,22 +20,25 @@ export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: "Vedant Gandhi | Software Engineer",
   description:
-    "Vedant Gandhi is a software engineer specialising in full-stack development, cloud technologies, and Generative AI. Currently building digital products at Axis Mutual Fund.",
+    "Vedant Gandhi is a software engineer specialising in Generative AI, retrieval-augmented generation, and LLM-powered systems, with production full-stack experience. Currently building enterprise AI tooling at Axis Mutual Fund.",
   keywords: [
     "Vedant Gandhi",
     "Software Engineer",
-    "Full Stack Developer",
-    "Next.js",
-    "React",
-    "AWS",
+    "AI Engineer",
     "Generative AI",
+    "RAG",
+    "LLM",
+    "LlamaIndex",
+    "AWS Bedrock",
+    "Java",
+    "Spring Boot",
     "Mumbai",
   ],
   authors: [{ name: "Vedant Gandhi" }],
   openGraph: {
     title: "Vedant Gandhi | Software Engineer",
     description:
-      "Software engineer experienced in full-stack development, cloud technologies, and Generative AI.",
+      "Software engineer experienced in Generative AI, retrieval-augmented generation, and LLM-powered systems, with production full-stack experience.",
     url: baseUrl,
     siteName: "Vedant Gandhi",
     locale: "en_IN",
@@ -53,7 +56,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Vedant Gandhi | Software Engineer",
     description:
-      "Software engineer experienced in full-stack development, cloud technologies, and Generative AI.",
+      "Software engineer experienced in Generative AI, retrieval-augmented generation, and LLM-powered systems, with production full-stack experience.",
     images: [`${baseUrl}/og.png`],
   },
   robots: {

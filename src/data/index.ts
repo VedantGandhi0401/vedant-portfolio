@@ -123,7 +123,7 @@ export const dataScientistProfile: ProfileData = {
     },
     {
       category: "Concepts",
-      skills: ["Feature Engineering", "Imbalanced Learning", "Model Evaluation", "Distributed Systems", "AI/ML"],
+      skills: ["Feature Engineering", "Imbalanced Learning", "Model Evaluation", "Distributed Systems", "AI", "ML", "DL"],
     },
   ],
 };
@@ -134,10 +134,10 @@ export const softwareEngineerProfile: ProfileData = {
   role: "Software Development Engineer",
   tagline: "Software Engineer building scalable backend systems and AI-powered applications.",
   description:
-    "Software engineer experienced in Java/Spring Boot, cloud-native architecture, and Generative AI. Currently at Axis Mutual Fund, shipping production APIs for investor-facing wealth management features and building enterprise RAG pipelines for investment research.",
+    "Software engineer experienced in Generative AI and cloud-native architecture, building enterprise RAG pipelines and production Java/Spring Boot APIs. Currently at Axis Mutual Fund, shipping AI-powered investment research tooling and investor-facing wealth management features.",
   resumePdf: "/resume-npci.pdf",
   about:
-    "I'm a software engineer with a B.Tech in Information Technology from VJTI, Mumbai. I build scalable backend systems and AI-powered applications, with a focus on Java/Spring Boot, cloud-native architecture, and retrieval-augmented generation. Currently at Axis Mutual Fund, I ship production Java APIs powering investor-facing wealth management features, drive performance improvements across B2B and B2C investment platforms, and build enterprise RAG pipelines that put proprietary research in analysts' hands in seconds.",
+    "I'm a software engineer with a B.Tech in Information Technology from VJTI, Mumbai. I build scalable backend systems and AI-powered applications, with a focus on retrieval-augmented generation, cloud-native architecture, and Java/Spring Boot backend engineering. Currently at Axis Mutual Fund, I build enterprise RAG pipelines that put proprietary research in analysts' hands in seconds, ship production Java APIs powering investor-facing wealth management features, and drive performance improvements across B2B and B2C investment platforms.",
   experiences: [
     {
       company: "Axis Mutual Fund",
@@ -146,9 +146,10 @@ export const softwareEngineerProfile: ProfileData = {
       location: "Mumbai, India",
       bullets: [
         "Built an enterprise RAG platform on LlamaIndex, GPT-4o/Claude, Qdrant and Redis with metadata-based access control, enabling analysts to securely query proprietary research without document leakage.",
-        "Engineered production Java/Spring Boot APIs powering SIP, Lump Sum and Goal Planning wealth management workflows, serving investor-facing features on a regulated fintech platform at scale.",
-        "Lifted Lighthouse performance scores from 20–30 to 70–80 (page load time reduced by 60%) across B2B and B2C investment platforms by diagnosing production bottlenecks and applying SSR, Critical CSS, Akamai CDN caching and lazy loading.",
-        "Delivered financial features across sprint planning and production release cycles in an Agile environment, collaborating directly with Product, QA and Business teams.",
+        "Deployed LLM-powered document intelligence pipelines that ingest annual reports, earnings-call transcripts and financial data, cutting analyst report turnaround from days to minutes.",
+        "Developing an AI-powered search engine that combines LLM-based query understanding with semantic retrieval, enabling investors to discover fund and scheme information through natural-language questions.",
+        "Shipped production features across B2B and B2C investment platforms using Next.js, React.js and Spring Boot, and engineered the Java services behind SIP, Lump Sum and Goal Planning workflows in Agile releases with Product, QA and Business teams.",
+        "Improved the Lighthouse Performance Score from 25 to 75 by applying SSR, Critical CSS, Akamai CDN caching and lazy loading, and instrumented 200+ GA4/GTM events across key investor journeys to expose funnel drop-offs.",
       ],
     },
     {
@@ -183,7 +184,7 @@ export const softwareEngineerProfile: ProfileData = {
   skillGroups: [
     {
       category: "Languages",
-      skills: ["Python", "Java", "SQL", "TypeScript", "JavaScript"],
+      skills: ["Python", "SQL", "TypeScript", "JavaScript", "Java"],
     },
     {
       category: "GenAI / LLM",
@@ -207,7 +208,7 @@ export const softwareEngineerProfile: ProfileData = {
     },
     {
       category: "Concepts",
-      skills: ["System Design", "Distributed Systems", "AI/ML"],
+      skills: ["System Design", "Distributed Systems", "AI", "ML", "DL"],
     },
   ],
 };
